@@ -1,4 +1,4 @@
-# Hi, I'm Jonathan 👋
+# Hi, I'm Jonathan 
 
 I Enjoy building web apps, Minecraft tools, and Discord bots as **raincakecat**.
 
