@@ -41,13 +41,13 @@ The planned structure runs from schools and classes down to individual lesson se
 
 ### Commonroom / StudyHub · The idea behind ClassParlor
 
-Commonroom / StudyHub began as a private space I built for my class to collect learning materials and using a self-hosted LLM, turn them into organized, searchable notes. ClassParlor builds on that foundation, with the aim of making shared class notebooks available to more schools and study groups.
+Commonroom / StudyHub began as a private space I built for my class to collect learning materials and turn them into organized, searchable notes. ClassParlor builds on that foundation, with the aim of making shared class notebooks available to more schools and study groups.
 
 The ideas I'm developing include:
 
 - **One shared notebook per class:** classmates contribute photos, PDFs, documents, and notes to the same collection.
 - **A clear lesson structure:** School → Year → Term → Class → Session, so materials stay connected to the lesson they belong to.
-- **Help turning uploads into study material:** text extraction, handwriting recognition, and AI-assisted notes and summaries, with links back to the original sources for checking.
+- **Help turning uploads into study material:** text extraction, handwriting recognition, and automated notes and summaries, with links back to the original sources for checking.
 - **Collaborative editing with history:** class members can improve shared notes, see who changed what, and restore earlier revisions.
 - **Private school workspaces:** invitations, class access, and roles keep each group's materials within its own community.
 
