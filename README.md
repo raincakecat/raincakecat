@@ -1,6 +1,6 @@
 # Hi, I'm Jonathan 
 
-I Enjoy building web apps, Minecraft tools, and Discord bots as **raincakecat**.
+I Enjoy building stuff under the alias **raincakecat**.
 
 ## Featured project: RestrictTiers
 
