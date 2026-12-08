@@ -1,6 +1,6 @@
 # Hi, I'm Jonathan 
 
-I Enjoy building stuff under the alias **raincakecat**.
+I Enjoy building stuff under the alias __**raincakecat**__.
 
 ## Featured project: RestrictTiers
 
